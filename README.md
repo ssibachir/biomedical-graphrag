@@ -18,6 +18,10 @@
 
 </div>
 
+## To do
+- [ ] Add Opik
+
+
 ## Table of Contents
 
 - [Biomedical GraphRAG](#biomedical-graphrag)
